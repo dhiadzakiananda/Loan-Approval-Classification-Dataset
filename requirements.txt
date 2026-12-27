@@ -1,0 +1,9 @@
+tensorflow-cpu==2.22.1; sys_platform != "darwin"
+tensorflow==2.22.1; sys_platform == "darwin"
+xgboost==3.5.0
+scikit-learn==1.9.1
+pandas==3.0.5
+numpy==2.5.3
+matplotlib
+streamlit==1.69.0
+joblib
