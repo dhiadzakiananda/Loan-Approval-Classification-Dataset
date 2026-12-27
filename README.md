@@ -2,9 +2,9 @@
 
 **LoanWise** adalah aplikasi web untuk memprediksi persetujuan pinjaman dan membandingkan dua model.
 
-- **Nama:** [isi nama]
-- **NIM:** [isi NIM]
-- **Mata kuliah:** [isi mata kuliah]
+- **Nama:** Dhia Dzaki Ananda
+- **NIM:** 202510370110118
+- **Mata kuliah:** Pembelajaran Mesin
 - **Institusi:** Universitas Muhammadiyah Malang
 - **Tema:** Economy
 - **Jenis data:** Tabular
